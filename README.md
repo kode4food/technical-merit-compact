@@ -14,6 +14,7 @@ Open-source projects exist to create and maintain software. Their governance sho
 
 The Technical Merit Compact is intended for projects that want to state clearly that:
 
+- Contributions take the form of issues rather than pull requests.
 - Contributions are evaluated on technical merit and value to the project.
 - Personal beliefs, identities, affiliations, popularity, and status are irrelevant to that evaluation.
 - Project infrastructure is not a platform for unrelated political or ideological advocacy.
@@ -30,7 +31,7 @@ It is not designed to manufacture agreement. It is designed to make disagreement
 
 Contributions are judged by correctness, reliability, maintainability, security, performance, architectural fit, usefulness, tests, documentation, and long-term cost.
 
-A technically competent contribution may still be rejected when it does not fit the project's direction or creates disproportionate complexity. A good patch is not automatically the right patch.
+A technically competent contribution may still be rejected when it does not fit the project's direction or creates disproportionate complexity. A good idea is not automatically the right idea.
 
 ### Political neutrality
 

@@ -8,6 +8,8 @@
 
 Contributors are welcome regardless of background, identity, nationality, political belief, or personal affiliation. What matters here is the quality of the work, the quality of the collaboration, and alignment with <PROJECT_NAME>'s goals.
 
+Contributions take the form of issues rather than pull requests. The project has people who can write code. What it needs is people who care enough to wear the product manager's hat, one issue at a time.
+
 These guidelines apply to <PROJECT_NAME>'s repositories, issue trackers, discussions, chat spaces, documentation, events, and other official project infrastructure.
 
 ## Technical Merit
@@ -26,7 +28,7 @@ Contributions are evaluated on their technical merit and value to <PROJECT_NAME>
 
 Reputation, seniority, popularity, and volume of participation do not entitle anyone to have a proposal accepted. A contributor's personal beliefs, identity, and affiliations are irrelevant to evaluating their work.
 
-A technically sound contribution may still be declined when it conflicts with <PROJECT_NAME>'s direction, introduces disproportionate complexity, creates an unacceptable maintenance burden, or compromises the coherence of the system. A good patch is not automatically the right patch for <PROJECT_NAME>.
+A technically sound contribution may still be declined when it conflicts with <PROJECT_NAME>'s direction, introduces disproportionate complexity, creates an unacceptable maintenance burden, or compromises the coherence of the system. A good idea is not automatically the right idea for <PROJECT_NAME>.
 
 ## Political Neutrality
 
